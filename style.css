@@ -1062,7 +1062,7 @@ header.scrolled {
     box-shadow:
         0 10px 30px rgba(168, 85, 247, 0.28);
 
-    border-color: rgba(168, 85, 247, 0.6);
+    border-color: rgba(144, 96, 193, 0.6);
 }
 
 .spec-header h3 {
@@ -1187,10 +1187,11 @@ header.scrolled {
 }
 
 .spec-course.completed {
-    border-color: rgba(52, 211, 153, 0.2);
+    border-color: rgba(52, 211, 153, 0.25);
 
-    background: rgba(52, 211, 153, 0.03);
+    background: rgba(18, 198, 93, 0.03);
 }
+
 
 .in-progress {
     display: inline-flex;
